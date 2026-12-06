@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nivara – Home Loans &amp; All Types of Loans in India</title>
+<meta name="description" content="Nivara helps you with home loans, balance transfer, personal, business and other loans. Check eligibility, calculate EMI and send an enquiry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2a52;--blue:#1d5fd1;--sky:#e8f0fc;--red:#d62839;--reddk:#b01e2d;--redlt:#fdecee;--grey:#5b6573;--line:#d9dee6;--bg:#f5f7fa}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;color:#1c2431;background:#fff;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy);color:#c6d4ec;font-size:.85rem;padding:6px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top a{text-decoration:none;color:#fff;font-weight:700}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.6rem;color:var(--navy);text-decoration:none;letter-spacing:-.5px}
+.logo span{color:var(--red)}
+nav{display:flex;align-items:center}
+nav a{margin-left:22px;text-decoration:none;color:var(--grey);font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:12px 22px;font-family:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--reddk)}
+nav a.btn{color:#fff;padding:8px 16px;margin-left:22px}
+.btn.alt{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.btn.alt:hover{background:var(--sky)}
+.btn.w{background:#fff;color:var(--red)}
+.btn.w:hover{background:var(--redlt)}
+:focus-visible{outline:3px solid #7aa7f0;outline-offset:2px}
+.hero{background:linear-gradient(180deg,var(--navy),#16407f);color:#fff;padding:52px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:rgba(255,255,255,.12);border-left:4px solid var(--red);padding:4px 12px;font-size:.88rem;font-weight:700;border-radius:0 6px 6px 0}
+h1{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;font-weight:800;letter-spacing:-1px;margin:14px 0}
+.hero p{color:#c6d4ec;max-width:48ch}
+.ticks{list-style:none;padding:0;margin:20px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.ticks li{padding-left:26px;position:relative;font-weight:500}
+.ticks li:before{content:"✓";position:absolute;left:0;color:#fff;background:var(--red);width:18px;height:18px;border-radius:50%;font-size:.7rem;text-align:center;line-height:18px;top:4px}
+.box{background:#fff;color:#1c2431;border-radius:14px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.25);border-top:5px solid var(--red)}
+.box h2{font-size:1.2rem;color:var(--navy)}
+.box .s{font-size:.85rem;color:var(--grey);margin-bottom:6px}
+label{display:block;font-size:.82rem;font-weight:700;color:var(--grey);margin-top:12px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;margin-top:4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.seg{display:flex;gap:8px;margin-top:4px}
+.seg label{flex:1;margin:0}
+.seg input{position:absolute;opacity:0;width:0}
+.seg span{display:block;text-align:center;border:1px solid var(--line);border-radius:8px;padding:10px;font-weight:700;color:var(--grey);cursor:pointer}
+.seg input:checked+span{background:var(--sky);border-color:var(--blue);color:var(--navy)}
+.seg input:focus-visible+span{outline:3px solid #7aa7f0}
+.box .btn{width:100%;margin-top:16px}
+.fine{font-size:.78rem;color:var(--grey);margin-top:10px;text-align:center}
+.stats{background:var(--bg);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:22px;padding-bottom:22px}
+.stats div{text-align:center}
+.stats b{display:block;color:var(--navy);font-size:1.05rem}
+.stats small{color:var(--grey)}
+section{padding:60px 0}
+section.grey{background:var(--bg)}
+h2.t{font-size:1.9rem;color:var(--navy);letter-spacing:-.5px;line-height:1.2}
+h2.t:after{content:"";display:block;width:48px;height:4px;background:var(--red);border-radius:2px;margin-top:10px}
+.sub{color:var(--grey);margin:12px 0 28px;max-width:62ch}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.why{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.why i{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--redlt);color:var(--red);font-style:normal;font-weight:800;margin-bottom:10px}
+.why h3{font-size:1.05rem;color:var(--navy)}
+.why p{font-size:.92rem;color:var(--grey);margin-top:4px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--sky);border-radius:14px;padding:28px;margin-bottom:18px;border-left:5px solid var(--red)}
+.feature h3{font-size:1.35rem;color:var(--navy)}
+.feature ul{padding-left:18px;color:#2b3648}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{border:1px solid var(--line);background:#fff;border-radius:10px;padding:18px}
+.card h3{font-size:1rem;color:var(--navy)}
+.card p{font-size:.9rem;color:var(--grey);margin:4px 0 10px}
+.card a{font-size:.9rem;font-weight:700;color:var(--red);text-decoration:none}
+.calcgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel h3{color:var(--navy);margin-bottom:6px}
+.panel label output{float:right;color:var(--navy)}
+input[type=range]{padding:0;border:0;accent-color:var(--red)}
+.big{font-size:2.2rem;font-weight:800;color:var(--navy);line-height:1.2}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:16px 0 8px;background:var(--line)}
+.bar i{background:var(--blue)}.bar b{background:var(--red)}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.kv span:first-child:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--grey)}
+.kv.p span:first-child:before{background:var(--blue)}.kv.i span:first-child:before{background:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.steps div{border-left:3px solid var(--red);padding-left:14px}
+.steps h3{font-size:1rem;color:var(--navy)}
+.steps p{font-size:.92rem;color:var(--grey)}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:0 18px}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:14px 0;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--red);font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p,details ul{padding-bottom:14px;color:#2b3648;font-size:.95rem}
+details ul{padding-left:20px}
+.cta{background:var(--red);color:#fff;padding:44px 0;text-align:center}
+.cta h2{font-size:1.7rem;letter-spacing:-.5px}
+.cta p{margin:8px 0 20px;opacity:.92}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+form.big2{max-width:720px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+form.big2 .full{grid-column:1/-1}
+footer{background:var(--navy);color:#b9c8e3;padding:32px 0;font-size:.88rem}
+footer .logo{color:#fff}
+.wa{position:fixed;right:16px;bottom:16px;background:var(--red);color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:6}
+@media(max-width:800px){.hero .wrap,.feature,.calcgrid,form.big2{grid-template-columns:1fr}nav a:not(.btn){display:none}.stats .wrap{grid-template-columns:1fr 1fr}.ticks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Home loans and all other loans, with guidance at every step</span><span>Call us: <a href="tel:+919849398798">98493 98798</a></span></div></div>
+<header><div class="wrap nav">
+<a class="logo" href="#">Niva<span>ra</span></a>
+<nav><a href="#loans">Loans</a><a href="#emi">EMI calculator</a><a href="#how">How it works</a><a href="#faq">FAQs</a><a class="btn" href="#cta">Apply now</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">Home loan specialists</span>
+<h1>Find the right home loan for your dream home</h1>
+<p>Tell us what you need and Nivara will guide you through eligibility, documents and lender follow-up, so you can focus on your new home.</p>
+<ul class="ticks">
+<li>Home purchase and construction</li>
+<li>Balance transfer and top-up</li>
+<li>Salaried and self-employed</li>
+<li>Help with documents</li>
+</ul>
+<a class="btn" href="tel:+919849398798">Call 98493 98798</a>
+</div>
+
+<div class="box" id="elig">
+<h2>Check your eligibility</h2>
+<p class="s">Share a few details and we will call you back.</p>
+<form id="ef">
+<div class="row">
+<div><label for="en">Full name</label><input id="en" required autocomplete="name"></div>
+<div><label for="ep">Mobile number</label><input id="ep" type="tel" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" autocomplete="tel"></div>
+</div>
+<label for="ev">Property value</label>
+<select id="ev"><option>Below ₹50 lakh</option><option>₹50 lakh – ₹1 crore</option><option>Above ₹1 crore</option><option>Not decided yet</option></select>
+<div class="row">
+<div><label for="el">Loan type</label><select id="el"></select></div>
+<div><label for="ec">City</label><select id="ec"><option>Hyderabad</option><option>Secunderabad</option><option>Bengaluru</option><option>Chennai</option><option>Mumbai</option><option>Pune</option><option>Delhi NCR</option><option>Other</option></select></div>
+</div>
+<label>Have you finalised the property?</label>
+<div class="seg"><label><input type="radio" name="fin" value="Yes" checked><span>Yes</span></label><label><input type="radio" name="fin" value="Still searching"><span>Still searching</span></label></div>
+<button class="btn" type="submit">Check eligibility on WhatsApp</button>
+<p class="fine">Your details are sent to Nivara on WhatsApp and used only to contact you about your loan.</p>
+</form>
+</div>
+</div></div>
+
+<div class="stats"><div class="wrap">
+<div><b>Home loans first</b><small>Our main focus</small></div>
+<div><b>12+ loan types</b><small>All your needs, one place</small></div>
+<div><b>Salaried and self-employed</b><small>Options for both</small></div>
+<div><b>Personal support</b><small>Call or WhatsApp anytime</small></div>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="t">Why choose Nivara</h2>
+<p class="sub">We make loans simple to understand and easy to apply for.</p>
+<div class="g3">
+<div class="why"><i>1</i><h3>Honest guidance</h3><p>We explain interest, fees and EMI clearly before you decide.</p></div>
+<div class="why"><i>2</i><h3>Right lender for you</h3><p>We help you pick options that match your income, profile and property.</p></div>
+<div class="why"><i>3</i><h3>Document help</h3><p>You get a clear checklist so nothing is missed or delayed.</p></div>
+<div class="why"><i>4</i><h3>Lower your interest</h3><p>Already have a home loan? Ask about balance transfer and top-up.</p></div>
+<div class="why"><i>5</i><h3>Follow-up till sanction</h3><p>We stay in touch with the lender so you do not have to chase.</p></div>
+<div class="why"><i>6</i><h3>Every loan in one place</h3><p>Home, personal, business, gold, vehicle, education and more.</p></div>
+</div>
+</div></section>
+
+<section class="grey" id="loans"><div class="wrap">
+<h2 class="t">Loans for every need</h2>
+<p class="sub">Home loans are our speciality. We also help with every other kind of loan.</p>
+<div class="feature">
+<div><h3>Home loans</h3><p style="margin:6px 0 16px;color:#2b3648">Buying, building or renovating? Choose the loan that fits your plan.</p><a class="btn" href="#elig" data-loan="Home loan – Purchase">Enquire about home loans</a></div>
+<ul><li>Home purchase loan</li><li>Plot purchase loan</li><li>Home construction loan</li><li>Home improvement and extension loan</li><li>Balance transfer (lower your interest)</li><li>Top-up loan</li><li>Loan against property</li></ul>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="emi"><div class="wrap">
+<h2 class="t">Home loan EMI calculator</h2>
+<p class="sub">Move the sliders to see your estimated monthly payment.</p>
+<div class="calcgrid">
+<div class="panel"><h3>Adjust details</h3>
+<label>Loan amount <output id="aO"></output></label><input type="range" id="a" min="100000" max="50000000" step="50000" value="3000000">
+<label>Interest rate (per year) <output id="rO"></output></label><input type="range" id="r" min="6" max="24" step="0.1" value="8.7">
+<label>Tenure <output id="tO"></output></label><input type="range" id="t" min="1" max="30" step="1" value="20">
+</div>
+<div class="panel"><h3>Your EMI breakdown</h3>
+<small style="color:var(--grey)">Monthly EMI</small><div class="big" id="emi"></div>
+<div class="bar"><i id="bp"></i><b id="bi"></b></div>
+<div class="kv p"><span>Principal amount</span><b id="pp"></b></div>
+<div class="kv i"><span>Total interest</span><b id="ti"></b></div>
+<div class="kv"><span>Total payment</span><b id="tp"></b></div>
+<a class="btn" style="margin-top:16px" href="#elig">Apply at this rate</a>
+</div>
+</div>
+<p class="fine" style="text-align:left;margin-top:10px">Estimates only. Final rate and charges depend on your profile and the lender.</p>
+</div></section>
+
+<section class="grey" id="how"><div class="wrap">
+<h2 class="t">How it works</h2>
+<p class="sub">Four simple steps from enquiry to sanction.</p>
+<div class="steps">
+<div><h3>Send your enquiry</h3><p>Fill the short form or message us on WhatsApp.</p></div>
+<div><h3>Talk to us</h3><p>We call you, understand your need and suggest suitable options.</p></div>
+<div><h3>Share documents</h3><p>We tell you exactly which papers are needed.</p></div>
+<div><h3>Get your loan</h3><p>We follow up with the lender until the loan is sanctioned.</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+<h2 class="t">Frequently asked questions</h2>
+<p class="sub">Quick answers about home loans.</p>
+<details><summary>What is the eligibility for a home loan?</summary>
+<ul><li>Age: usually 21 to 65 years (varies by lender)</li><li>Credit score: 750 or above is preferred</li><li>Salaried: some years of stable work experience</li><li>Self-employed: a few years of business continuity</li><li>Income: must be enough to pay the EMI comfortably</li></ul></details>
+<details><summary>Which documents do I need?</summary>
+<ul><li>ID and address proof (Aadhaar, PAN)</li><li>Income proof (salary slips, Form 16, ITR, bank statements)</li><li>Property papers</li><li>Passport-size photos</li></ul></details>
+<details><summary>What fees and charges apply?</summary>
+<p>Lenders may charge a processing fee, legal and valuation fees, and statutory charges such as stamp duty and registration. These vary by lender, so we explain them before you apply.</p></details>
+<details><summary>What is a home loan balance transfer?</summary>
+<p>You move your outstanding home loan to another lender offering a lower interest rate or better terms, which can reduce your EMI or total interest.</p></details>
+<details><summary>Can I get a top-up loan?</summary>
+<p>Depending on your eligibility and the lender, you may get an extra amount on your existing home loan for renovation, education or other needs.</p></details>
+</div></section>
+
+<div class="cta" id="cta"><div class="wrap">
+<h2>Ready to apply? It takes 5 minutes.</h2>
+<p>Send your details and we will get back to you.</p>
+<a class="btn w" href="#elig">Check eligibility</a>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="t">Contact us</h2>
+<p class="sub">Prefer to talk? Reach us any way you like.</p>
+<div class="contact">
+<a class="btn alt" href="tel:+919849398798">Call 98493 98798</a>
+<a class="btn alt" href="https://wa.me/919849398798">WhatsApp</a>
+<a class="btn alt" href="mailto:naresh9301@gmail.com">naresh9301@gmail.com</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<a class="logo" href="#">Niva<span style="color:var(--red)">ra</span></a>
+<p style="margin-top:8px">Phone and WhatsApp: 98493 98798 · Email: naresh9301@gmail.com</p>
+<p style="margin-top:8px">Nivara is a loan advisory and assistance service. Loans are sanctioned by banks and financial institutions at their sole discretion, subject to their terms, eligibility and documentation. Interest rates and EMI shown here are estimates only.</p>
+<p style="margin-top:8px">© <span id="y"></span> Nivara. All rights reserved.</p>
+</div></footer>
+<a class="wa" href="https://wa.me/919849398798">Chat on WhatsApp</a>
+
+<script>
+var loans=[["Personal loan","For medical needs, travel, weddings or any personal expense."],["Business loan","Working capital and growth funding for your business."],["Loan against property","Use your property to raise a larger amount."],["Gold loan","Quick cash against your gold ornaments."],["Vehicle loan","Car, two-wheeler and commercial vehicle loans."],["Education loan","Study in India or abroad with flexible repayment."],["MSME / Mudra loan","Support for small businesses and self-employed people."],["Loan against securities","Borrow against shares or mutual funds."],["Credit card","Compare and apply for suitable cards."],["Loan for salaried","Quick options for salaried employees."],["Loan for self-employed","For traders, shop owners and professionals."],["Other loan","Not listed? Tell us what you need."]];
+var g=document.getElementById('grid'),sel=document.getElementById('el');
+["Home loan – Purchase","Home loan – Construction","Home loan – Plot","Home loan – Improvement","Home loan – Balance transfer"].forEach(function(x){sel.add(new Option(x,x))});
+loans.forEach(function(x){g.insertAdjacentHTML('beforeend','<div class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p><a href="#elig" data-loan="'+x[0]+'">Enquire</a></div>');sel.add(new Option(x[0],x[0]))});
+document.addEventListener('click',function(e){var d=e.target.closest('[data-loan]');if(d)sel.value=d.getAttribute('data-loan')});
+var A=document.getElementById('a'),R=document.getElementById('r'),T=document.getElementById('t');
+function inr(v){return '₹'+Math.round(v).toLocaleString('en-IN')}
+function $(i){return document.getElementById(i)}
+function calc(){
+ var P=+A.value,r=+R.value/1200,n=+T.value*12,e=P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1),tot=e*n;
+ $('aO').textContent=inr(P);$('rO').textContent=(+R.value).toFixed(1)+'%';$('tO').textContent=T.value+(T.value==1?' year':' years');
+ $('emi').textContent=inr(e);$('pp').textContent=inr(P);$('ti').textContent=inr(tot-P);$('tp').textContent=inr(tot);
+ $('bp').style.width=(P/tot*100)+'%';$('bi').style.width=((tot-P)/tot*100)+'%';
+}
+[A,R,T].forEach(function(i){i.addEventListener('input',calc)});calc();
+$('ef').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ var q=function(s){return encodeURIComponent(s)},f=document.querySelector('input[name=fin]:checked').value;
+ var msg='Hello Nivara, I would like to check my loan eligibility.%0AName: '+q($('en').value.trim())+'%0APhone: '+q($('ep').value.trim())+'%0ALoan type: '+q($('el').value)+'%0AProperty value: '+q($('ev').value)+'%0ACity: '+q($('ec').value)+'%0AProperty finalised: '+q(f);
+ window.open('https://wa.me/919849398798?text='+msg,'_blank');
+});
+$('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
